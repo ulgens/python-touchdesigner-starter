@@ -1,0 +1,31 @@
+[project]
+name = "python-touchdesigner-starter"
+version = "0.1.0"
+description = "The base Python env for TouchDesigner-integrated Python projects"
+readme = "README.md"
+authors = [
+    { name = "Ülgen Sarıkavak", email = "foss@ulgenwanders.net" },
+]
+requires-python = "==3.11.10"
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ipdb==0.13.13",
+    "ipython==9.15.0",
+    { include-group = "pytest" },
+]
+pytest = [
+    "pytest==9.1.1",
+    "pytest-randomly==4.1.0",
+    "pytest-xdist==3.8.0",
+]
+
+[tool.uv]
+# The earliest version that supports the current lock file revision
+required-version = ">=0.8.4"
+package = false
