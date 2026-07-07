@@ -108,3 +108,5 @@ ignore = [
 # Use of "assert" is normal and expected in the test files.
 # https://docs.astral.sh/ruff/rules/assert/
 "**/tests/**" = ["S101"]
+# Use of "print" is normal for the purpose of this file.
+"scripts/inspect.py" = ["T201"]
